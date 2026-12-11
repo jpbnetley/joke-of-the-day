@@ -9,9 +9,6 @@ inputs:
     options:
       - development
       - production
-  node_version: 
-    type: string
-    required: true
   VERCEL_ORG_ID:
     description: 'org id'
     required: true
