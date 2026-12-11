@@ -1,3 +1,10 @@
+# [1.1.0-dev.375](https://github.com/jpbnetley/joke-of-the-day/compare/v1.1.0-dev.374...v1.1.0-dev.375) (2026-12-11)
+
+
+### Bug Fixes
+
+* migrate to node 26 ([#2343](https://github.com/jpbnetley/joke-of-the-day/issues/2343)) ([3f4b30f](https://github.com/jpbnetley/joke-of-the-day/commit/3f4b30f00d0913aab366bb338d92f8f45c62ea00))
+
 # [1.1.0-dev.374](https://github.com/jpbnetley/joke-of-the-day/compare/v1.1.0-dev.373...v1.1.0-dev.374) (2026-12-11)
 
 
