@@ -1,3 +1,10 @@
+# [1.1.0-dev.376](https://github.com/jpbnetley/joke-of-the-day/compare/v1.1.0-dev.375...v1.1.0-dev.376) (2026-12-14)
+
+
+### Bug Fixes
+
+* **deps:** update packages ([#2346](https://github.com/jpbnetley/joke-of-the-day/issues/2346)) ([e94df52](https://github.com/jpbnetley/joke-of-the-day/commit/e94df52d395951f7284e02cb370c63e8e71e591b))
+
 # [1.1.0-dev.375](https://github.com/jpbnetley/joke-of-the-day/compare/v1.1.0-dev.374...v1.1.0-dev.375) (2026-12-11)
 
 
